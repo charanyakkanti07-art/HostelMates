@@ -1,0 +1,34 @@
+src/components/common/Navbar.tsx(5,10): error TS6133: 'Home' is declared but its value is never read.
+src/components/common/ProtectedRoute.tsx(4,10): error TS1484: 'UserRole' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/hostel/BookingModal.tsx(5,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/hostel/HostelCard.tsx(3,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/Button.tsx(30,8): error TS2322: Type '{ children: (ReactNode | Element)[]; disabled: boolean | undefined; form?: string | undefined; formAction?: string | ((formData: FormData) => void | Promise<...>) | undefined; ... 285 more ...; ref: ForwardedRef<...>; }' is not assignable to type 'Omit<HTMLMotionProps<"button">, "ref">'.
+  Types of property 'onDrag' are incompatible.
+    Type 'DragEventHandler<HTMLButtonElement> | undefined' is not assignable to type '((event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => void) | undefined'.
+      Type 'DragEventHandler<HTMLButtonElement>' is not assignable to type '(event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => void'.
+        Types of parameters 'event' and 'event' are incompatible.
+          Type 'MouseEvent | TouchEvent | PointerEvent' is not assignable to type 'DragEvent<HTMLButtonElement>'.
+            Type 'MouseEvent' is missing the following properties from type 'DragEvent<HTMLButtonElement>': dataTransfer, nativeEvent, isDefaultPrevented, isPropagationStopped, persist
+src/components/ui/GlassCard.tsx(3,18): error TS1484: 'HTMLMotionProps' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AuthContext.tsx(2,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/context/AuthContext.tsx(5,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Chat.tsx(9,10): error TS1484: 'ChatMessage' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Chat.tsx(9,23): error TS1484: 'Chat' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Home.tsx(10,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/HostelDetail.tsx(5,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/HostelDetail.tsx(5,18): error TS1484: 'Review' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/HostelDetail.tsx(10,49): error TS6133: 'User' is declared but its value is never read.
+src/pages/Login.tsx(6,10): error TS1484: 'UserRole' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/OwnerDashboard.tsx(5,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/OwnerDashboard.tsx(5,18): error TS1484: 'Booking' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Search.tsx(2,47): error TS6133: 'where' is declared but its value is never read.
+src/pages/Search.tsx(4,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Search.tsx(9,40): error TS6133: 'X' is declared but its value is never read.
+src/pages/Search.tsx(81,9): error TS6133: 'toggleFacility' is declared but its value is never read.
+src/pages/Signup.tsx(6,10): error TS1484: 'UserRole' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Signup.tsx(10,16): error TS6133: 'LogIn' is declared but its value is never read.
+src/pages/StudentDashboard.tsx(5,10): error TS1484: 'Hostel' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/StudentDashboard.tsx(5,10): error TS6133: 'Hostel' is declared but its value is never read.
+src/pages/StudentDashboard.tsx(5,18): error TS1484: 'Booking' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/StudentDashboard.tsx(6,1): error TS6133: 'HostelCard' is declared but its value is never read.
+src/pages/StudentDashboard.tsx(9,66): error TS6133: 'Heart' is declared but its value is never read.
