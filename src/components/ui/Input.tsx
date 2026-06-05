@@ -1,7 +1,7 @@
 import React from 'react';
-import { Form, FormControlProps } from 'react-bootstrap';
+import { Form } from 'react-bootstrap';
 
-export interface InputProps extends Omit<FormControlProps, 'as'>, React.InputHTMLAttributes<HTMLInputElement> {
+export interface InputProps extends React.ComponentProps<typeof Form.Control> {
   error?: string;
 }
 

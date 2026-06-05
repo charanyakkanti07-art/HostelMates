@@ -102,7 +102,7 @@ const HostelDetail: React.FC = () => {
         </div>
 
         <div className="flex gap-3">
-          <Button variant="outline" className="rounded-xl px-4 glass shadow-sm">
+          <Button variant="outline-primary" className="rounded-xl px-4 glass shadow-sm">
             <MessageSquare className="w-4 h-4 mr-2" /> Chat with Owner
           </Button>
         </div>
@@ -226,7 +226,7 @@ const HostelDetail: React.FC = () => {
                     {hostel.bedsAvailable} Beds Left
                   </Badge>
                 ) : (
-                  <Badge variant="destructive">Sold Out</Badge>
+                  <Badge variant="danger">Sold Out</Badge>
                 )}
               </div>
             </div>
@@ -239,7 +239,7 @@ const HostelDetail: React.FC = () => {
                 Request to Book
               </Button>
             ) : user?.role === 'OWNER' ? (
-              <Button disabled variant="outline" className="w-full rounded-2xl">
+              <Button disabled variant="outline-primary" className="w-full rounded-2xl">
                 Owners cannot book
               </Button>
             ) : (

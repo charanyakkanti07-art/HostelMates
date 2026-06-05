@@ -139,7 +139,7 @@ const Home: React.FC = () => {
             <p className="text-muted-foreground text-lg">Top-rated spaces loved by students.</p>
           </div>
           <Link to="/search">
-            <Button variant="outline" className="hidden md:flex">View All</Button>
+            <Button variant="outline-primary" className="hidden md:flex">View All</Button>
           </Link>
         </div>
 
@@ -166,7 +166,7 @@ const Home: React.FC = () => {
         
         <div className="mt-8 text-center md:hidden">
            <Link to="/search">
-            <Button variant="outline" className="w-full">View All Hostels</Button>
+            <Button variant="outline-primary" className="w-full">View All Hostels</Button>
           </Link>
         </div>
       </section>

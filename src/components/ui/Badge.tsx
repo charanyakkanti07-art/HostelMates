@@ -2,7 +2,7 @@ import React from 'react';
 import { cn } from '@/lib/utils';
 
 export interface BadgeProps extends React.HTMLAttributes<HTMLDivElement> {
-  variant?: 'default' | 'secondary' | 'outline' | 'destructive' | 'success';
+  variant?: 'default' | 'secondary' | 'outline' | 'danger' | 'success';
 }
 
 const Badge = React.forwardRef<HTMLDivElement, BadgeProps>(
@@ -11,7 +11,7 @@ const Badge = React.forwardRef<HTMLDivElement, BadgeProps>(
     const variants = {
       default: 'border-transparent bg-primary text-primary-foreground shadow hover:bg-primary/80',
       secondary: 'border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80',
-      destructive: 'border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80',
+      danger: 'border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80',
       outline: 'text-foreground',
       success: 'border-transparent bg-green-500/20 text-green-700 dark:text-green-400 border border-green-500/30'
     };

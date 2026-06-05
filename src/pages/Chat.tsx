@@ -192,11 +192,11 @@ const Chat: React.FC = () => {
                 <form onSubmit={handleSendMessage} className="flex gap-2">
                   <Input 
                     value={newMessage}
-                    onChange={(e) => setNewMessage(e.target.value)}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) => setNewMessage(e.target.value)}
                     placeholder="Type a message..."
                     className="rounded-full bg-background/60 h-12"
                   />
-                  <Button type="submit" size="icon" className="rounded-full shrink-0 h-12 w-12" disabled={!newMessage.trim()}>
+                  <Button type="submit" size="sm" className="rounded-full shrink-0 h-12 w-12" disabled={!newMessage.trim()}>
                     <Send className="w-5 h-5 ml-1" />
                   </Button>
                 </form>

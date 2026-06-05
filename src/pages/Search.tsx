@@ -104,11 +104,11 @@ const Search: React.FC = () => {
             className="pl-9 h-12 rounded-xl"
             placeholder="Search city or college..." 
             value={searchTerm}
-            onChange={(e) => setSearchTerm(e.target.value)}
+            onChange={(e: React.ChangeEvent<HTMLInputElement>) => setSearchTerm(e.target.value)}
           />
         </div>
         <Button 
-          variant="outline" 
+          variant="outline-primary" 
           className="h-12 w-12 p-0 shrink-0 rounded-xl"
           onClick={() => setShowFilters(!showFilters)}
         >
@@ -146,7 +146,7 @@ const Search: React.FC = () => {
                     className="pl-9"
                     placeholder="E.g., Koramangala, Delhi" 
                     value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) => setSearchTerm(e.target.value)}
                   />
                 </div>
               </div>
@@ -255,7 +255,7 @@ const Search: React.FC = () => {
             <p className="text-muted-foreground max-w-sm mb-6">
               We couldn't find any hostels matching your current filters. Try adjusting your search criteria.
             </p>
-            <Button variant="outline" onClick={clearFilters}>
+            <Button variant="outline-primary" onClick={clearFilters}>
               Clear all filters
             </Button>
           </div>

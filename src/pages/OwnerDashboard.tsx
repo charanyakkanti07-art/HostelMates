@@ -144,7 +144,7 @@ const OwnerDashboard: React.FC = () => {
               ) : (
                 <div className="text-center py-12">
                   <p className="text-muted-foreground mb-4">You haven't listed any properties yet.</p>
-                  <Button variant="outline" onClick={() => setIsAddModalOpen(true)}>Add your first hostel</Button>
+                  <Button variant="outline-primary" onClick={() => setIsAddModalOpen(true)}>Add your first hostel</Button>
                 </div>
               )}
             </section>
@@ -161,7 +161,7 @@ const OwnerDashboard: React.FC = () => {
                     <div key={booking.id} className="p-5 rounded-2xl bg-background/50 border border-border">
                       <div className="flex justify-between items-start mb-3">
                         <div>
-                          <Badge variant={booking.status === 'CONFIRMED' ? 'success' : booking.status === 'REJECTED' ? 'destructive' : 'secondary'} className="mb-2">
+                          <Badge variant={booking.status === 'CONFIRMED' ? 'success' : booking.status === 'REJECTED' ? 'danger' : 'secondary'} className="mb-2">
                             {booking.status}
                           </Badge>
                           <p className="text-xs text-muted-foreground">ID: {booking.id.substring(0,8)}</p>
@@ -186,7 +186,7 @@ const OwnerDashboard: React.FC = () => {
                             <CheckCircle2 className="w-4 h-4 mr-2" /> Approve
                           </Button>
                           <Button 
-                            variant="destructive" 
+                            variant="danger" 
                             className="flex-1"
                             onClick={() => handleBookingUpdate(booking.id, 'REJECTED')}
                           >

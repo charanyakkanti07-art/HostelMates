@@ -99,7 +99,7 @@ const StudentDashboard: React.FC = () => {
                     <div>
                       <div className="flex items-center gap-2 mb-1">
                         <span className="font-bold text-lg">Hostel ID: {booking.hostelId.substring(0,6)}...</span>
-                        <Badge variant={booking.status === 'CONFIRMED' ? 'success' : booking.status === 'REJECTED' ? 'destructive' : 'secondary'}>
+                        <Badge variant={booking.status === 'CONFIRMED' ? 'success' : booking.status === 'REJECTED' ? 'danger' : 'secondary'}>
                           {booking.status}
                         </Badge>
                       </div>
